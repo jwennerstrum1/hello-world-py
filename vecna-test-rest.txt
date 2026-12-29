@@ -1,0 +1,1 @@
+Local GitHub integration test for the rest draft route.
